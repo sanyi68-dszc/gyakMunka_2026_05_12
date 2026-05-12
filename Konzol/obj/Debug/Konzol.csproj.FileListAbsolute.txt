@@ -1,0 +1,7 @@
+C:\Users\tanulo\source\repos\OOPDoga_SzatmariSandor\Konzol\bin\Debug\Konzol.exe.config
+C:\Users\tanulo\source\repos\OOPDoga_SzatmariSandor\Konzol\bin\Debug\Konzol.exe
+C:\Users\tanulo\source\repos\OOPDoga_SzatmariSandor\Konzol\bin\Debug\Konzol.pdb
+C:\Users\tanulo\source\repos\OOPDoga_SzatmariSandor\Konzol\obj\Debug\Konzol.csprojAssemblyReference.cache
+C:\Users\tanulo\source\repos\OOPDoga_SzatmariSandor\Konzol\obj\Debug\Konzol.csproj.CoreCompileInputs.cache
+C:\Users\tanulo\source\repos\OOPDoga_SzatmariSandor\Konzol\obj\Debug\Konzol.exe
+C:\Users\tanulo\source\repos\OOPDoga_SzatmariSandor\Konzol\obj\Debug\Konzol.pdb
